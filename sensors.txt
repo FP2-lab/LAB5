@@ -1,0 +1,11 @@
+# name type window readings...   (more readings than the window size: only the last ones stay)
+temp_room double 5 21.5 21.7 22.0 22.4 22.1 22.6 22.9
+temp_outdoor double 5 3.2 3.0 2.8 2.9 3.1
+humidity_hall int 8 45 46 44 47 48 50 49 51 52 53
+humidity_attic int 8 60 61 62
+pressure_a float 6 1013.2 1013.0 1012.8 1012.5 1012.1 1011.9 1011.7
+pressure_b float 6 1008.0 1008.5 1009.0
+motion_door bool 8 0 1 1 0 1 0 0 1 1 1
+motion_garage bool 8 0 0 0 1
+door_open bool 12 1 1 0 0 1 0 1 1 1 0 0 1 1 1
+window_open bool 12 0 0 0 0 1 1
